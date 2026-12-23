@@ -1,4 +1,4 @@
-<a href="https://srxnvseid.pages.dev/en"><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="Said Sarukhanov, Software Engineer. Specialized in AI for software engineering. Actively learning how to integrate AI solutions into intelligent systems."></picture></a>
+<a href="https://srxnvseid.pages.dev/en"><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="Said Sarukhanov, AI Engineer. Specializing in AI for software engineering. Actively learning how to integrate AI solutions into intelligent systems."></picture></a>
 
 <a href="https://srxnvseid.pages.dev/en"><picture><source media="(max-width: 600px)" srcset="assets/portfolio-mobile.svg"><img src="assets/portfolio.svg" width="50%" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/srxnvseid/"><picture><source media="(max-width: 600px)" srcset="assets/linkedin-mobile.svg"><img src="assets/linkedin.svg" width="50%" alt="LinkedIn"></picture></a>
 
